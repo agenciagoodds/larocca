@@ -92,8 +92,8 @@
   justify-content: center;
   min-width: 180px;
   padding: 0.85rem 2.5rem;
-  border: 1px solid #ce2b37;
-  background: transparent;
+  border: 1px solid #d1972e;
+  background: #d1972e;
   color: var(--white);
   font-family: var(--font-body);
   font-size: 0.72rem;
@@ -102,12 +102,17 @@
   text-transform: uppercase;
   transition:
     background 0.25s ease,
-    border-color 0.25s ease;
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.2s ease;
 }
 
 .exploreButton:hover {
-  background: #009246;
-  border-color: var(--white);
+  background: transparent;
+  border-color: #e5ad45;
+  color: var(--white);
+  box-shadow: 0 8px 24px rgba(209, 151, 46, 0.22);
+  transform: translateY(-1px);
 }
 
 @media (max-width: 900px) {
