@@ -1,0 +1,39 @@
+---
+description: Nunca deixar palavra viúva em textos de UI
+alwaysApply: true
+---
+
+# Sem palavras viúvas
+
+**Regra obrigatória:** nunca deixar uma palavra sozinha na última linha de parágrafo, título ou bloco de texto visível.
+
+## Ao escrever ou renderizar copy
+
+1. Prefira quebra manual (`\n`) ou non-breaking space (`\u00A0`) entre as duas últimas palavras de cada frase.
+2. Use `preventWidows()` de `@/lib/text` em textos dinâmicos vindos do JSON/CMS.
+3. Aplique a classe CSS `widowSafe` (`text-wrap: pretty`) em parágrafos e subtítulos.
+
+## Exemplos
+
+```tsx
+// ❌ BAD — "procedência." pode ficar viúva
+<p>{description}</p>
+
+// ✅ GOOD
+<p className={styles.subtitle}>{preventWidows(description)}</p>
+```
+
+```css
+.subtitle {
+  text-wrap: pretty;
+}
+```
+
+```text
+// ❌ BAD
+...qualidade e
+procedência.
+
+// ✅ GOOD — nbsp entre as duas últimas palavras
+...qualidade e procedência.
+```

@@ -1,0 +1,177 @@
+.topBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: clamp(72px, 10vw, 88px);
+  padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 6vw, 5.5rem) 0;
+}
+
+.topBarOpen {
+  z-index: 210;
+}
+
+.logoBlock {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.logoMark {
+  width: clamp(120px, 14vw, 180px);
+  height: auto;
+  object-fit: contain;
+}
+
+.menuButton {
+  position: relative;
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menuCircle {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+}
+
+.menuIcon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.menuLine {
+  display: block;
+  width: 22px;
+  height: 1px;
+  background: var(--white);
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.menuButtonOpen {
+  position: fixed;
+  top: clamp(1.25rem, 3vw, 2rem);
+  right: clamp(1.25rem, 6vw, 5.5rem);
+  z-index: 220;
+  width: 44px;
+  height: 44px;
+}
+
+.menuButtonOpen .menuIcon {
+  gap: 6px;
+}
+
+.menuButtonOpen .menuLine {
+  width: 16px;
+}
+
+.menuButtonOpen .menuLine:nth-child(1) {
+  transform: translateY(3px) rotate(45deg);
+}
+
+.menuButtonOpen .menuLine:nth-child(2) {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+.menuOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
+}
+
+.menuOverlayOpen {
+  opacity: 1;
+  visibility: visible;
+}
+
+.menuPanel {
+  position: relative;
+  width: min(320px, 85vw);
+  height: 100%;
+  padding: 6rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: rgba(12, 11, 9, 0.96);
+  backdrop-filter: blur(16px);
+  transform: translateX(100%);
+  transition: transform 0.35s ease;
+}
+
+.menuOverlayOpen .menuPanel {
+  transform: translateX(0);
+}
+
+.menuLink {
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+  transition: color 0.2s ease;
+}
+
+.menuLink:hover {
+  color: var(--white);
+}
+
+.menuWhatsapp {
+  margin-top: auto;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+@media (max-width: 640px) {
+  .logoMark {
+    width: clamp(100px, 28vw, 130px);
+  }
+
+  .menuButton {
+    width: 58px;
+    height: 58px;
+  }
+
+  .menuButtonOpen {
+    width: 38px;
+    height: 38px;
+    top: 1.25rem;
+    right: 1.25rem;
+  }
+
+  .topBar {
+    min-height: 58px;
+  }
+}

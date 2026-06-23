@@ -1,0 +1,71 @@
+.section {
+  padding: clamp(5.5rem, 14vh, 9rem) clamp(1.25rem, 6vw, 5.5rem);
+  background: #faf9f7;
+  color: var(--accent);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 clamp(0.85rem, 2vh, 1.1rem);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(29, 27, 21, 0.42);
+}
+
+.title {
+  margin: 0 0 clamp(1rem, 2.5vh, 1.25rem);
+  font-family: var(--font-title);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.message {
+  margin: 0 0 clamp(2rem, 4vh, 2.75rem);
+  max-width: 32rem;
+  font-size: clamp(0.92rem, 1.35vw, 1rem);
+  line-height: 1.8;
+  color: rgba(29, 27, 21, 0.58);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+  padding: 0.85rem 2.5rem;
+  border: 1px solid rgba(29, 27, 21, 0.72);
+  background: transparent;
+  color: var(--accent);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.cta:hover {
+  background: rgba(29, 27, 21, 0.04);
+  border-color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .cta {
+    width: 100%;
+    max-width: 280px;
+  }
+}

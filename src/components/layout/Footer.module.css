@@ -1,0 +1,142 @@
+.footer {
+  padding: clamp(4rem, 10vh, 5.5rem) clamp(1.25rem, 6vw, 5.5rem) clamp(2rem, 4vh, 2.5rem);
+  background: #080808;
+  color: var(--white);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.5rem, 3vh, 2rem);
+  padding-bottom: clamp(2rem, 4vh, 2.5rem);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mainRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.logo {
+  width: clamp(100px, 12vw, 140px);
+  height: auto;
+  object-fit: contain;
+}
+
+.brandMeta {
+  max-width: 28rem;
+}
+
+.tagline {
+  margin: 0 0 0.65rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.location {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.34);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.navLink {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.52);
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--white);
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.contactLink {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.52);
+  transition: color 0.2s ease;
+}
+
+.contactLink:hover {
+  color: rgba(232, 168, 50, 0.9);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  padding: clamp(2rem, 4vh, 2.5rem) 0;
+}
+
+.badge {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 320px);
+  opacity: 0.95;
+}
+
+.bottom {
+  padding-top: clamp(1.25rem, 3vh, 1.5rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  text-align: center;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.34);
+}
+
+@media (max-width: 900px) {
+  .mainRow {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .brandMeta {
+    max-width: none;
+    text-align: center;
+  }
+
+  .nav,
+  .contact {
+    align-items: center;
+  }
+}

@@ -1,0 +1,72 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(5.5rem, 14vh, 9rem) clamp(1.25rem, 6vw, 5.5rem);
+  background: #080808;
+  color: var(--white);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: end;
+  margin-bottom: clamp(2rem, 5vh, 2.75rem);
+  padding-bottom: clamp(1.5rem, 3vh, 2rem);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.caption {
+  margin: 0;
+  justify-self: end;
+  max-width: 24rem;
+  font-family: var(--font-title);
+  font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.88);
+  text-align: right;
+}
+
+.frame {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #000;
+}
+
+@media (max-width: 768px) {
+  .header {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .caption {
+    justify-self: start;
+    max-width: none;
+    text-align: left;
+  }
+}

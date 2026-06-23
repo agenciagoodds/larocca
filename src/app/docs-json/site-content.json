@@ -1,0 +1,700 @@
+{
+  "meta": {
+    "source": "https://www.laroccacomex.com.br",
+    "extractedAt": "2026-06-23",
+    "baseUrl": "https://www.laroccacomex.com.br",
+    "language": "pt-BR"
+  },
+  "brand": {
+    "name": "La Rocca Comex",
+    "tagline": "O melhor do mundo para seu negócio",
+    "copyright": "La Rocca Comex © 2024. Todos os direitos reservados."
+  },
+  "theme": {
+    "colors": {
+      "primary": "#cf8815",
+      "accent": "#1d1b15",
+      "gray": "#f8f5f0",
+      "greenBanner": "#22593b",
+      "whatsappButton": "#22bb4f"
+    },
+    "fonts": {
+      "title": "Playfair Display",
+      "body": "Montserrat",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;600;700&display=swap"
+    }
+  },
+  "navigation": [
+    { "label": "Home", "href": "/index.html", "slug": "home" },
+    { "label": "Quem Somos", "href": "/quem-somos.html", "slug": "quem-somos" },
+    { "label": "Produtos", "href": "/produtos.html", "slug": "produtos" },
+    { "label": "Contato", "href": "/contato.html", "slug": "contato" }
+  ],
+  "contact": {
+    "whatsapp": {
+      "number": "+55 11 99196 5315",
+      "numberRaw": "5511991965315",
+      "url": "https://wa.me/5511991965315",
+      "urlWithMessage": "https://wa.me/5511991965315?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20para%20pedir%20os%20produtos%20com%20a%20LA%20ROCCA!",
+      "defaultMessage": "Olá, vim pelo site e quero mais informações para pedir os produtos com a LA ROCCA!"
+    },
+    "phone": {
+      "display": "+55 11 3208 6126",
+      "url": "tel:+551132086126"
+    },
+    "email": {
+      "address": "comercial@laroccacomex.com.br",
+      "url": "mailto:comercial@laroccacomex.com.br"
+    },
+    "website": {
+      "display": "www.laroccacomex.com.br",
+      "url": "https://laroccacomex1.websiteseguro.com/"
+    },
+    "instagram": {
+      "handle": "@laroccabr",
+      "url": "https://www.instagram.com/laroccabr"
+    },
+    "location": "A LA ROCCA COMEX ESTÁ SEDIADA EM SÃO PAULO - CAPITAL"
+  },
+  "assets": {
+    "images": [
+      {
+        "id": "logo-header",
+        "file": "logox2.png",
+        "url": "https://www.laroccacomex.com.br/logox2.png",
+        "alt": "La Rocca Logo",
+        "usage": ["header", "mobile-menu"]
+      },
+      {
+        "id": "logo-footer",
+        "file": "logo.png",
+        "url": "https://www.laroccacomex.com.br/logo.png",
+        "alt": "La Rocca Logo mini",
+        "usage": ["footer"]
+      },
+      {
+        "id": "selo-comex",
+        "file": "selocomex.jpg",
+        "url": "https://www.laroccacomex.com.br/selocomex.jpg",
+        "alt": "Selo Comex",
+        "usage": ["footer"]
+      },
+      {
+        "id": "hero-bg",
+        "file": "img26.png",
+        "url": "https://www.laroccacomex.com.br/img26.png",
+        "alt": "Hero background",
+        "usage": ["home-hero-background"]
+      },
+      {
+        "id": "marca-bg",
+        "file": "img21.png",
+        "url": "https://www.laroccacomex.com.br/img21.png",
+        "alt": "Marca section background",
+        "usage": ["home-marca-background"]
+      },
+      {
+        "id": "preview-tomate",
+        "file": "previewtomate.png",
+        "url": "https://www.laroccacomex.com.br/previewtomate.png",
+        "alt": "Preview tomate",
+        "usage": ["home-produtos-info-background"]
+      },
+      {
+        "id": "truck",
+        "file": "truck10.png",
+        "url": "https://www.laroccacomex.com.br/truck10.png",
+        "alt": "Caminhão La Rocca",
+        "usage": ["footer-cta", "contato", "produtos", "quem-somos"]
+      },
+      {
+        "id": "produto-san-marzano-home",
+        "file": "img30.jpg",
+        "url": "https://www.laroccacomex.com.br/img30.jpg",
+        "alt": "Tomate San Marzano",
+        "usage": ["home-produto-card"]
+      },
+      {
+        "id": "produto-pelado-home",
+        "file": "img35.jpg",
+        "url": "https://www.laroccacomex.com.br/img35.jpg",
+        "alt": "Pomodori Pelati",
+        "usage": ["home-produto-card"]
+      },
+      {
+        "id": "produto-polpa-home",
+        "file": "img25.png",
+        "url": "https://www.laroccacomex.com.br/img25.png",
+        "alt": "Polpa de Tomate Finíssima",
+        "usage": ["home-produto-card"]
+      },
+      {
+        "id": "quem-somos-hero-bg",
+        "file": "img14.jpg",
+        "url": "https://www.laroccacomex.com.br/img14.jpg",
+        "alt": "Quem Somos hero background",
+        "usage": ["quem-somos-hero-background"]
+      },
+      {
+        "id": "why-la-rocca",
+        "file": "whyla.png",
+        "url": "https://www.laroccacomex.com.br/whyla.png",
+        "alt": "Por que La Rocca",
+        "usage": ["quem-somos"]
+      },
+      {
+        "id": "historia",
+        "file": "history.png",
+        "url": "https://www.laroccacomex.com.br/history.png",
+        "alt": "História",
+        "usage": ["quem-somos"]
+      },
+      {
+        "id": "missao-visao-valores",
+        "file": "goals.jpg",
+        "url": "https://www.laroccacomex.com.br/goals.jpg",
+        "alt": "Missão, Visão e Valores",
+        "usage": ["quem-somos"]
+      },
+      {
+        "id": "produtos-hero-bg",
+        "file": "img17.png",
+        "url": "https://www.laroccacomex.com.br/img17.png",
+        "alt": "Produtos hero background",
+        "usage": ["produtos-hero-background"]
+      },
+      {
+        "id": "categoria-tomates",
+        "file": "btomate.png",
+        "url": "https://www.laroccacomex.com.br/btomate.png",
+        "alt": "Produtos de Tomate Importados",
+        "usage": ["produtos-categoria"]
+      },
+      {
+        "id": "categoria-conservas",
+        "file": "conservas.png",
+        "url": "https://www.laroccacomex.com.br/conservas.png",
+        "alt": "Conservas",
+        "usage": ["produtos-categoria"]
+      },
+      {
+        "id": "contato-hero-bg",
+        "file": "img20.png",
+        "url": "https://www.laroccacomex.com.br/img20.png",
+        "alt": "Contato hero background",
+        "usage": ["contato-hero-background"]
+      },
+      {
+        "id": "prod-tomate-longo",
+        "file": "interi.png",
+        "url": "https://www.laroccacomex.com.br/interi.png",
+        "alt": "Tomate Pelado Inteiro",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-polpa",
+        "file": "polpa.png",
+        "url": "https://www.laroccacomex.com.br/polpa.png",
+        "alt": "Polpa Finíssima de Tomate",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-san-marzano-dop",
+        "file": "pomodori2.png",
+        "url": "https://www.laroccacomex.com.br/pomodori2.png",
+        "alt": "Tomate San Marzano DOP",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-alcachofra",
+        "file": "alcachofra.png",
+        "url": "https://www.laroccacomex.com.br/alcachofra.png",
+        "alt": "Alcachofra - Gustarosso",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-alcaparras",
+        "file": "alcaparras.png",
+        "url": "https://www.laroccacomex.com.br/alcaparras.png",
+        "alt": "Alcaparras - La Rocca",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-cebolinha",
+        "file": "cebolinha.png",
+        "url": "https://www.laroccacomex.com.br/cebolinha.png",
+        "alt": "Cebolinha Cristal",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-champignon",
+        "file": "champignon.png",
+        "url": "https://www.laroccacomex.com.br/champignon.png",
+        "alt": "Champignon Fatiado - La Rocca",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-pimenta-biquinho",
+        "file": "pimentabiquinho.png",
+        "url": "https://www.laroccacomex.com.br/pimentabiquinho.png",
+        "alt": "Pimenta Biquinho - La Rocca",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-azeitona-fatiada",
+        "file": "pretafatiada.png",
+        "url": "https://www.laroccacomex.com.br/pretafatiada.png",
+        "alt": "Azeitona Preta Fatiada - La Rocca",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-azeitona-sem-caroco",
+        "file": "pretasem.png",
+        "url": "https://www.laroccacomex.com.br/pretasem.png",
+        "alt": "Azeitona Preta Sem Caroço- La Rocca",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-tomate-seco-oleo",
+        "file": "secooleo.png",
+        "url": "https://www.laroccacomex.com.br/secooleo.png",
+        "alt": "Tomate Seco em Óleo - La Rocca",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "prod-tomate-seco-conserva",
+        "file": "secocon.png",
+        "url": "https://www.laroccacomex.com.br/secocon.png",
+        "alt": "Tomate Seco em Conserva- La Rocca",
+        "usage": ["produtos"]
+      }
+    ],
+    "videos": [
+      {
+        "id": "flag-truck",
+        "file": "flagtruck.mp4",
+        "url": "https://www.laroccacomex.com.br/flagtruck.mp4",
+        "usage": ["home-banner", "produtos-banner"],
+        "autoplay": true,
+        "muted": true,
+        "loop": true
+      },
+      {
+        "id": "quem-somos-video",
+        "file": "meuvideo.mp4",
+        "url": "https://www.laroccacomex.com.br/meuvideo.mp4",
+        "usage": ["quem-somos"]
+      },
+      {
+        "id": "produtos-video",
+        "file": "meuvideo2.mp4",
+        "url": "https://www.laroccacomex.com.br/meuvideo2.mp4",
+        "usage": ["produtos"]
+      },
+      {
+        "id": "contato-delivery",
+        "file": "flagdelivery2.mp4",
+        "url": "https://www.laroccacomex.com.br/flagdelivery2.mp4",
+        "usage": ["contato-hero"],
+        "autoplay": true,
+        "muted": true,
+        "loop": true
+      }
+    ]
+  },
+  "shared": {
+    "whatsappBanner": {
+      "text": "Dúvidas ou pedidos? Fale direto com nosso atendimento!",
+      "buttonLabel": "Falar no WhatsApp",
+      "href": "https://wa.me/5511991965315?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20para%20pedir%20os%20produtos%20com%20a%20LA%20ROCCA!"
+    },
+    "footerCta": {
+      "eyebrow": "Peça agora",
+      "title": "Faça seu pedido agora!",
+      "message": "Trabalhe com ingredientes premium, direto dos melhores produtores do mundo, para sua cozinha profissional",
+      "buttonLabel": "Fale conosco",
+      "image": {
+        "file": "truck10.png",
+        "url": "https://www.laroccacomex.com.br/truck10.png",
+        "alt": "Caminhão La Rocca"
+      },
+      "href": "https://wa.me/5511991965315?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20para%20pedir%20os%20produtos%20com%20a%20LA%20ROCCA!"
+    },
+    "footerBadges": [
+      {
+        "file": "selocomex.png",
+        "url": "/images/selocomex.png",
+        "alt": "Selo ITALCAM — Câmara de Comércio Italiana de São Paulo"
+      }
+    ]
+  },
+  "pages": {
+    "home": {
+      "slug": "home",
+      "title": "La Rocca Comex | O melhor do mundo para seu negócio",
+      "sourceUrl": "https://www.laroccacomex.com.br/index.html",
+      "hero": {
+        "brand": "LA ROCCA COMEX",
+        "title": "O melhor do mundo para\nsua cozinha profissional",
+        "description": "Ingredientes importados, sabor autêntico e excelência em cada detalhe.\nAtendendo pizzarias, restaurantes e chefs que valorizam tradição, qualidade e procedência.",
+        "backgroundImage": {
+          "file": "img26.png",
+          "url": "https://www.laroccacomex.com.br/img26.png"
+        },
+        "cta": {
+          "label": "Faça uma cotação agora!",
+          "href": "https://wa.me/5511991965315?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20para%20pedir%20os%20produtos%20com%20a%20LA%20ROCCA!"
+        }
+      },
+      "intro": {
+        "title": "Excelência em ingredientes importados",
+        "text": "A La Rocca Comex traz o verdadeiro sabor e tradição européia ao Brasil.\nImportamos oficialmente tomates das melhores regiões da Itália.\nProdutos premium para chefs, pizzarias e negócios que exigem o melhor da gastronomia.",
+        "highlight": "Importamos oficialmente tomates das melhores regiões da Itália.",
+        "summary": "A La Rocca Comex traz o verdadeiro sabor e tradição europeia ao Brasil, com produtos premium para cozinhas profissionais.",
+        "image": {
+          "file": "gustarosso-pelati.png",
+          "url": "/images/gustarosso-pelati.png",
+          "alt": "Gustarosso Pomodori Pelati Integri"
+        },
+        "cta": {
+          "label": "Sobre a La Rocca Comex",
+          "href": "/quem-somos.html"
+        }
+      },
+      "productsPreview": {
+        "title": "Nossos Produtos",
+        "subtitle": "Ingredientes premium importados diretamente da Itália para elevar cada receita da sua cozinha profissional.",
+        "items": [
+          {
+            "id": "san-marzano-especial",
+            "name": "Tomate San Marzano Especial",
+            "description": "O autêntico rei dos tomates italianos,\ndireto para as receitas mais exigentes e sofisticadas.",
+            "image": {
+              "file": "img30.jpg",
+              "url": "https://www.laroccacomex.com.br/img30.jpg",
+              "alt": "Tomate San Marzano"
+            },
+            "cta": {
+              "label": "Saiba mais",
+              "href": "/produtos.html"
+            }
+          },
+          {
+            "id": "tomate-pelado-inteiro",
+            "name": "Tomate Pelado Inteiro",
+            "description": "Tomates pelados premium, perfeitos\npara molhos clássicos e bases de alta cozinha.",
+            "image": {
+              "file": "img35.jpg",
+              "url": "https://www.laroccacomex.com.br/img35.jpg",
+              "alt": "Pomodori Pelati"
+            },
+            "cta": {
+              "label": "Saiba mais",
+              "href": "/produtos.html"
+            }
+          },
+          {
+            "id": "polpa-finissima",
+            "name": "Polpa de Tomate Finíssima",
+            "description": "É o resultado direto da colheita do tomate 100% italiano maduro longo, sem pele, peneirado em pedaços finíssimos, acrescido do caldo dos próprios tomates.",
+            "image": {
+              "file": "img25.png",
+              "url": "https://www.laroccacomex.com.br/img25.png",
+              "alt": "Polpa de Tomate Finíssima"
+            },
+            "cta": {
+              "label": "Saiba mais",
+              "href": "/produtos.html"
+            }
+          }
+        ]
+      },
+      "marcaSection": {
+        "eyebrow": "Nossa marca",
+        "title": "Qualidade Premium Que Transforma Seu Negócio",
+        "description": "Na La Rocca Comex, selecionamos cada produto com curadoria exigente para garantir o melhor do mundo em sua cozinha. Nossa linha é composta apenas por ingredientes de origem controlada, livres de aditivos, com total rastreabilidade e procedência.\n\nTrabalhamos apenas com produtores que compartilham nosso compromisso com a autenticidade, sustentabilidade e sabor.\n\nEleve o nível dos seus pratos e conquiste seus clientes com qualidade superior, tradição e confiança.",
+        "highlight": "Eleve o nível dos seus pratos e conquiste seus clientes com qualidade superior, tradição e confiança.",
+        "tags": ["Rastreabilidade", "Sustentabilidade", "Autenticidade"],
+        "backgroundImage": {
+          "file": "img21.png",
+          "url": "https://www.laroccacomex.com.br/img21.png",
+          "alt": "La Rocca Comex"
+        }
+      },
+      "qualityInfo": {
+        "eyebrow": "Certificações & Qualidade",
+        "text": "Todos os nossos produtos possuem ingredientes de origem 100% italiana, não contêm nem derivam de organismos geneticamente modificados (GMO FREE), não entram em contato com substâncias ionizantes ou radiantes, e passam por controle de qualidade rigoroso — da fazenda à sua cozinha.\n\nNosso compromisso é entregar aos chefs e negócios gastronômicos qualidade premium, rastreabilidade e muito sabor.",
+        "highlight": "Todos os nossos produtos possuem ingredientes de origem 100% italiana,",
+        "items": [
+          "GMO Free",
+          "Sem ionização ou radiação",
+          "Controle rigoroso da fazenda à cozinha"
+        ],
+        "backgroundImage": {
+          "file": "previewtomate.png",
+          "url": "https://www.laroccacomex.com.br/previewtomate.png",
+          "alt": "Tomates premium La Rocca"
+        }
+      },
+      "bannerVideo": {
+        "file": "flagtruck.mp4",
+        "url": "https://www.laroccacomex.com.br/flagtruck.mp4",
+        "eyebrow": "Da Itália para sua cozinha",
+        "caption": "Logística eficiente e ingredientes premium em todo o Brasil"
+      }
+    },
+    "quemSomos": {
+      "slug": "quem-somos",
+      "title": "Quem Somos | La Rocca Comex",
+      "sourceUrl": "https://www.laroccacomex.com.br/quem-somos.html",
+      "hero": {
+        "title": "Quem Somos",
+        "description": "Na La Rocca Comex, a gente acredita que cada ingrediente tem uma história — e que ela merece ser bem contada no prato.",
+        "backgroundImage": {
+          "file": "img14.jpg",
+          "url": "https://www.laroccacomex.com.br/img14.jpg"
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "body": "Somos uma importadora especializada em alimentos de alta qualidade, com foco total no mercado de Food Service. Restaurantes, pizzarias, hotéis e cozinhas profissionais contam com a gente para receber produtos com procedência garantida, sabor autêntico e compromisso com a sustentabilidade. Nosso portfólio é montado com curadoria rigorosa. Não escolhemos só pelo rótulo bonito ou pela fama: cada fornecedor é selecionado com base em critérios técnicos, responsabilidade ambiental e compromisso com a excelência. A gente só traz o que confia. E só confia no que entregaria na nossa própria mesa."
+        },
+        {
+          "type": "video",
+          "file": "meuvideo.mp4",
+          "url": "https://www.laroccacomex.com.br/meuvideo.mp4"
+        },
+        {
+          "type": "image",
+          "file": "whyla.png",
+          "url": "https://www.laroccacomex.com.br/whyla.png",
+          "alt": "Por que La Rocca"
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "file": "history.png",
+              "url": "https://www.laroccacomex.com.br/history.png",
+              "alt": "História"
+            },
+            {
+              "file": "goals.jpg",
+              "url": "https://www.laroccacomex.com.br/goals.jpg",
+              "alt": "Missão, Visão e Valores"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "body": "Cada ingrediente La Rocca Comex carrega sabor, origem e responsabilidade, e o seu cliente percebe a diferença no primeiro garfo."
+        }
+      ],
+      "cta": {
+        "text": "Conheça nossa linha completa de ingredientes premium e surpreenda seus clientes!",
+        "buttonLabel": "Ver produtos",
+        "href": "/produtos.html"
+      },
+      "footerCta": {
+        "buttonLabel": "Fale conosco",
+        "href": "/contato.html"
+      }
+    },
+    "produtos": {
+      "slug": "produtos",
+      "title": "Produtos | La Rocca Comex",
+      "sourceUrl": "https://www.laroccacomex.com.br/produtos.html",
+      "hero": {
+        "title": "Produtos",
+        "subtitle": "La Rocca Comex",
+        "description": "Selecionamos os melhores ingredientes estrangeiros para Food Service. Descubra qualidade, procedência e sabor único em cada embalagem!",
+        "backgroundImage": {
+          "file": "img17.png",
+          "url": "https://www.laroccacomex.com.br/img17.png"
+        }
+      },
+      "categories": [
+        {
+          "id": "tomates",
+          "name": "Produtos de Tomate Importados",
+          "image": {
+            "file": "btomate.png",
+            "url": "https://www.laroccacomex.com.br/btomate.png",
+            "alt": "Produtos de Tomate Importados"
+          },
+          "products": [
+            {
+              "id": "tomate-longo-sem-pele",
+              "name": "Tomate Italiano Longo sem pele",
+              "description": "Tomate de qualidade híbrida, cultivado nas regiões de Molise e Campânia pelos melhores agricultores. O método de cultivo é chamado de \"método integrado de controle de pragas\", o meio ambiente é protegido e o próprio produto não utiliza nenhum pesticida prejudicial, mas apenas aqueles provenientes de plantas e animais.",
+              "image": {
+                "file": "interi.png",
+                "url": "https://www.laroccacomex.com.br/interi.png",
+                "alt": "Tomate Pelado Inteiro"
+              }
+            },
+            {
+              "id": "polpa-finissima",
+              "name": "Polpa Finíssima de Tomate Italiano",
+              "description": "Polpa autêntica obtida diretamente de tomate italiano longo sem pele, perfeito para restaurantes e pizzarias. A polpa finíssima de tomate é constituída por uma mistura de tomate maduro processado em pedaços muito finos e sumo de tomate, pré-embalado em embalagens metálicas herméticas, estabilizado através de tratamentos de pasteurização.",
+              "image": {
+                "file": "polpa.png",
+                "url": "https://www.laroccacomex.com.br/polpa.png",
+                "alt": "Polpa Finíssima de Tomate"
+              }
+            },
+            {
+              "id": "san-marzano-dop",
+              "name": "Tomate San Marzano DOP",
+              "description": "O lendário tomate San Marzano é cultivado exclusivamente na região protegida do Agro Sarnese-Nocerino (DOP), na Itália. Reconhecido pelo seu formato alongado, cor intensa e sabor adocicado, é o rei da culinária italiana autêntica. Ideal para pizzas napolitanas, molhos e pratos gourmet. A produção respeita práticas tradicionais e o controle rigoroso do consórcio DOP, garantindo qualidade, autenticidade e rastreabilidade.",
+              "image": {
+                "file": "pomodori2.png",
+                "url": "https://www.laroccacomex.com.br/pomodori2.png",
+                "alt": "Tomate San Marzano DOP"
+              }
+            }
+          ]
+        },
+        {
+          "id": "conservas",
+          "name": "Conservas",
+          "image": {
+            "file": "conservas.png",
+            "url": "https://www.laroccacomex.com.br/conservas.png",
+            "alt": "Conservas"
+          },
+          "products": [
+            {
+              "id": "alcachofra-gustarosso",
+              "name": "Alcachofra - Gustarosso",
+              "description": "Alcachofras selecionadas, colhidas no ponto ideal de maturação e conservadas para preservar sabor, textura e qualidade. Produto versátil, com perfil suave e levemente adocicado, ideal para antepastos, saladas, massas, pizzas e aplicações gastronômicas diversas.",
+              "image": {
+                "file": "alcachofra.png",
+                "url": "https://www.laroccacomex.com.br/alcachofra.png",
+                "alt": "Alcachofra - Gustarosso"
+              }
+            },
+            {
+              "id": "alcaparras",
+              "name": "Alcaparras - La Rocca",
+              "description": "As Alcaparras La Rocca são cuidadosamente selecionadas para garantir qualidade, sabor e textura excepcionais. Conservadas com todo cuidado, levam até você um toque sofisticado e especial para suas receitas.",
+              "image": {
+                "file": "alcaparras.png",
+                "url": "https://www.laroccacomex.com.br/alcaparras.png",
+                "alt": "Alcaparras - La Rocca"
+              }
+            },
+            {
+              "id": "cebolinha-cristal",
+              "name": "Cebolinha Cristal - La Rocca",
+              "description": "Nossas cebolinhas são selecionadas com rigor para garantir frescor, crocância e sabor equilibrado. Conservadas com cuidado, são perfeitas para dar um toque especial e refinado às suas receitas.",
+              "image": {
+                "file": "cebolinha.png",
+                "url": "https://www.laroccacomex.com.br/cebolinha.png",
+                "alt": "Cebolinha Cristal"
+              }
+            },
+            {
+              "id": "champignon-fatiado",
+              "name": "Champignon Fatiado - La Rocca",
+              "description": "Os Champignons Fatiados La Rocca são cuidadosamente selecionados para garantir textura macia e sabor suave e marcante. Conservados com qualidade, são ideais para trazer praticidade e um toque especial às suas receitas.",
+              "image": {
+                "file": "champignon.png",
+                "url": "https://www.laroccacomex.com.br/champignon.png",
+                "alt": "Champignon Fatiado - La Rocca"
+              }
+            },
+            {
+              "id": "pimenta-biquinho",
+              "name": "Pimenta Biquinho - La Rocca",
+              "description": "Nossas pimentas biquinho são selecionadas com cuidado para garantir sabor suave, levemente adocicado e sem ardência. Conservadas com qualidade, são perfeitas para dar um toque especial e delicado às suas receitas.",
+              "image": {
+                "file": "pimentabiquinho.png",
+                "url": "https://www.laroccacomex.com.br/pimentabiquinho.png",
+                "alt": "Pimenta Biquinho - La Rocca"
+              }
+            },
+            {
+              "id": "azeitona-preta-fatiada",
+              "name": "Azeitona Preta Fatiada - La Rocca",
+              "description": "Nossas azeitonas pretas fatiadas são selecionadas com rigor para garantir sabor intenso e textura ideal. Conservadas com qualidade, são perfeitas para trazer praticidade e um toque especial às suas receitas.",
+              "image": {
+                "file": "pretafatiada.png",
+                "url": "https://www.laroccacomex.com.br/pretafatiada.png",
+                "alt": "Azeitona Preta Fatiada - La Rocca"
+              }
+            },
+            {
+              "id": "azeitona-preta-sem-caroco",
+              "name": "Azeitona Preta Sem Caroço- La Rocca",
+              "description": "Nossas azeitonas pretas sem caroço são cuidadosamente selecionadas para garantir sabor intenso e textura macia. Conservadas com qualidade, oferecem praticidade e um toque especial para suas receitas do dia a dia.",
+              "image": {
+                "file": "pretasem.png",
+                "url": "https://www.laroccacomex.com.br/pretasem.png",
+                "alt": "Azeitona Preta Sem Caroço- La Rocca"
+              }
+            },
+            {
+              "id": "tomate-seco-oleo",
+              "name": "Tomate Seco em Óleo - La Rocca",
+              "description": "Nossos tomates secos no óleo são selecionados com cuidado para garantir sabor intenso e textura macia. Conservados em óleo de qualidade, são ideais para trazer praticidade e um toque especial às suas receitas.",
+              "image": {
+                "file": "secooleo.png",
+                "url": "https://www.laroccacomex.com.br/secooleo.png",
+                "alt": "Tomate Seco em Óleo - La Rocca"
+              }
+            },
+            {
+              "id": "tomate-seco-conserva",
+              "name": "Tomate Seco em Conserva - La Rocca",
+              "description": "Nossos tomates secos em conserva são cuidadosamente selecionados para garantir sabor marcante e textura equilibrada. Preparados com qualidade, são perfeitos para adicionar praticidade e um toque especial às suas receitas.",
+              "image": {
+                "file": "secocon.png",
+                "url": "https://www.laroccacomex.com.br/secocon.png",
+                "alt": "Tomate Seco em Conserva- La Rocca"
+              }
+            }
+          ]
+        }
+      ],
+      "highlight": {
+        "title": "Qualidade que transforma o seu cardápio",
+        "bannerVideo": {
+          "file": "flagtruck.mp4",
+          "url": "https://www.laroccacomex.com.br/flagtruck.mp4"
+        },
+        "secondaryVideo": {
+          "file": "meuvideo2.mp4",
+          "url": "https://www.laroccacomex.com.br/meuvideo2.mp4"
+        }
+      }
+    },
+    "contato": {
+      "slug": "contato",
+      "title": "Contato | La Rocca Comex",
+      "sourceUrl": "https://www.laroccacomex.com.br/contato.html",
+      "hero": {
+        "title": "Contato",
+        "description": "A La Rocca conecta você aos melhores ingredientes estrangeiros para Food Service. Atendimento especializado, confiança, qualidade e logística eficiente para todo o Brasil.",
+        "backgroundImage": {
+          "file": "img20.png",
+          "url": "https://www.laroccacomex.com.br/img20.png"
+        },
+        "video": {
+          "file": "flagdelivery2.mp4",
+          "url": "https://www.laroccacomex.com.br/flagdelivery2.mp4"
+        }
+      },
+      "main": {
+        "title": "Entre em contato com a La Rocca Comex",
+        "description": "Sua empresa merece os melhores ingredientes, com procedência, sabor e segurança alimentar. Fale agora com nosso atendimento comercial e descubra como podemos ajudar a transformar o seu negócio com produtos premium e entrega rápida, diretamente da Itália para sua cozinha.",
+        "callout": "Tem dúvidas, deseja um orçamento ou quer saber sobre condições especiais?"
+      },
+      "location": {
+        "title": "Onde Estamos",
+        "address": "A LA ROCCA COMEX ESTÁ SEDIADA EM SÃO PAULO - CAPITAL"
+      }
+    }
+  }
+}

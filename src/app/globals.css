@@ -1,0 +1,62 @@
+:root {
+  --primary: #cf8815;
+  --primary-light: #e8a832;
+  --primary-dark: #a86a0a;
+  --accent: #1d1b15;
+  --accent-soft: #2a261c;
+  --surface: #12100c;
+  --surface-elevated: #1a1712;
+  --surface-card: #211d16;
+  --gray: #f8f5f0;
+  --gray-muted: #b8b0a3;
+  --green-banner: #22593b;
+  --whatsapp: #22bb4f;
+  --white: #ffffff;
+  --border: rgba(207, 136, 21, 0.22);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --shadow-gold: 0 24px 80px rgba(207, 136, 21, 0.18);
+  --font-title: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-body: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  --header-height: 88px;
+  --banner-height: 52px;
+  --max-width: 1280px;
+  --section-gap: clamp(5rem, 10vw, 8rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  color: var(--gray);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: rgba(207, 136, 21, 0.35);
+  color: var(--white);
+}
+
+.widowSafe {
+  text-wrap: pretty;
+}

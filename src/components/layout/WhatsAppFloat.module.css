@@ -1,0 +1,42 @@
+.button {
+  position: fixed;
+  right: 25px;
+  bottom: 40px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #27d045;
+  color: var(--white);
+  box-shadow: 0 8px 28px rgba(39, 208, 69, 0.35);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 12px 32px rgba(39, 208, 69, 0.45);
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-width: 640px) {
+  .button {
+    right: 20px;
+    bottom: 24px;
+    width: 56px;
+    height: 56px;
+  }
+
+  .icon {
+    width: 30px;
+    height: 30px;
+  }
+}
