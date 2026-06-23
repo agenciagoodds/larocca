@@ -132,9 +132,21 @@
   position: absolute;
   inset: 0;
   border-radius: 999px;
-  background: linear-gradient(90deg, #f2c87d 0%, #e07848 52%, #ce2b37 100%);
   -webkit-mask: linear-gradient(#000 0 0);
   mask: linear-gradient(#000 0 0);
+}
+
+.menuToggle span:nth-child(1)::before {
+  background: #009246;
+}
+
+.menuToggle span:nth-child(2)::before {
+  background: #ffffff;
+  box-shadow: 0 0 0 0.5px rgba(29, 27, 21, 0.12);
+}
+
+.menuToggle span:nth-child(3)::before {
+  background: #ce2b37;
 }
 
 .menuToggleOpen span:nth-child(1) {

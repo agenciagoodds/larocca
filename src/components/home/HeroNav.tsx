@@ -67,6 +67,7 @@ export function HeroNav({ brand, navigation, logoUrl, whatsappUrl }: HeroNavProp
             <span className={styles.menuIcon} aria-hidden="true">
               <span className={styles.menuLine} />
               <span className={styles.menuLine} />
+              <span className={styles.menuLine} />
             </span>
           </button>
         )}
@@ -111,6 +112,7 @@ export function HeroNav({ brand, navigation, logoUrl, whatsappUrl }: HeroNavProp
         >
           <span className={styles.menuCircle} aria-hidden="true" />
           <span className={styles.menuIcon} aria-hidden="true">
+            <span className={styles.menuLine} />
             <span className={styles.menuLine} />
             <span className={styles.menuLine} />
           </span>

@@ -93,7 +93,7 @@
   min-width: 180px;
   padding: 0.85rem 2.5rem;
   border: 1px solid #d1972e;
-  background: #d1972e;
+  background: transparent;
   color: var(--white);
   font-family: var(--font-body);
   font-size: 0.72rem;
@@ -108,10 +108,10 @@
 }
 
 .exploreButton:hover {
-  background: transparent;
-  border-color: #e5ad45;
+  background: #d1972e;
+  border-color: #d1972e;
   color: var(--white);
-  box-shadow: 0 8px 24px rgba(209, 151, 46, 0.22);
+  box-shadow: 0 8px 24px rgba(209, 151, 46, 0.32);
   transform: translateY(-1px);
 }
 

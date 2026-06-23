@@ -70,8 +70,9 @@
   border: none;
   background: transparent;
   cursor: pointer;
-  --menu-accent-gradient: linear-gradient(135deg, #f2c87d 0%, #e07848 48%, #ce2b37 100%);
-  --menu-accent-gradient-horizontal: linear-gradient(90deg, #f2c87d 0%, #e07848 52%, #ce2b37 100%);
+  --flag-green: #009246;
+  --flag-white: #ffffff;
+  --flag-red: #ce2b37;
 }
 
 .menuCircle {
@@ -79,7 +80,7 @@
   inset: 0;
   border: none;
   border-radius: 50%;
-  background: var(--menu-accent-gradient);
+  background: var(--flag-white);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
 }
@@ -91,7 +92,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 5px;
 }
 
 .menuLine {
@@ -110,9 +111,20 @@
   position: absolute;
   inset: 0;
   border-radius: 999px;
-  background: var(--menu-accent-gradient-horizontal);
   -webkit-mask: linear-gradient(#000 0 0);
   mask: linear-gradient(#000 0 0);
+}
+
+.menuLine:nth-child(1)::before {
+  background: var(--flag-green);
+}
+
+.menuLine:nth-child(2)::before {
+  background: var(--flag-white);
+}
+
+.menuLine:nth-child(3)::before {
+  background: var(--flag-red);
 }
 
 .menuButtonOpen {
@@ -125,7 +137,7 @@
 }
 
 .menuButtonOpen .menuIcon {
-  gap: 6px;
+  gap: 4px;
 }
 
 .menuButtonOpen .menuLine {
@@ -133,11 +145,15 @@
 }
 
 .menuButtonOpen .menuLine:nth-child(1) {
-  transform: translateY(4px) rotate(45deg);
+  transform: translateY(6px) rotate(45deg);
 }
 
 .menuButtonOpen .menuLine:nth-child(2) {
-  transform: translateY(-4px) rotate(-45deg);
+  opacity: 0;
+}
+
+.menuButtonOpen .menuLine:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
 }
 
 .menuOverlay {
