@@ -36,16 +36,23 @@ export function HeroNav({ brand, navigation, logoUrl, whatsappUrl }: HeroNavProp
     <>
       <div className={styles.topBar}>
         <Link href="/" className={styles.logoBlock} onClick={closeMenu}>
-          <Image
-            src={logoUrl}
-            alt={brand.name}
-            width={313}
-            height={313}
-            quality={100}
-            priority
-            className={styles.logoMark}
-            sizes="(max-width: 640px) 130px, 180px"
-          />
+          <span className={styles.logoWrap}>
+            <Image
+              src={logoUrl}
+              alt={brand.name}
+              width={313}
+              height={313}
+              quality={100}
+              priority
+              className={styles.logoMark}
+              sizes="(max-width: 640px) 130px, 180px"
+            />
+            <span className={styles.flag} aria-hidden="true">
+              <span className={`${styles.flagStripe} ${styles.flagGreen}`} />
+              <span className={`${styles.flagStripe} ${styles.flagWhite}`} />
+              <span className={`${styles.flagStripe} ${styles.flagRed}`} />
+            </span>
+          </span>
         </Link>
 
         {!menuOpen && (
