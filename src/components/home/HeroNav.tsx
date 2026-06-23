@@ -30,10 +30,12 @@ export function HeroNav({ brand, navigation, logoUrl, whatsappUrl }: HeroNavProp
     };
   }, [menuOpen]);
 
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <>
-      <div className={`${styles.topBar} ${menuOpen ? styles.topBarOpen : ""}`}>
-        <Link href="/" className={styles.logoBlock} onClick={() => setMenuOpen(false)}>
+      <div className={styles.topBar}>
+        <Link href="/" className={styles.logoBlock} onClick={closeMenu}>
           <Image
             src={logoUrl}
             alt={brand.name}
@@ -46,29 +48,36 @@ export function HeroNav({ brand, navigation, logoUrl, whatsappUrl }: HeroNavProp
           />
         </Link>
 
-        <button
-          type="button"
-          className={`${styles.menuButton} ${menuOpen ? styles.menuButtonOpen : ""}`}
-          aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          <span className={styles.menuCircle} aria-hidden="true" />
-          <span className={styles.menuIcon} aria-hidden="true">
-            <span className={styles.menuLine} />
-            <span className={styles.menuLine} />
-          </span>
-        </button>
+        {!menuOpen && (
+          <button
+            type="button"
+            className={styles.menuButton}
+            aria-label="Abrir menu"
+            aria-expanded={false}
+            onClick={() => setMenuOpen(true)}
+          >
+            <span className={styles.menuCircle} aria-hidden="true" />
+            <span className={styles.menuIcon} aria-hidden="true">
+              <span className={styles.menuLine} />
+              <span className={styles.menuLine} />
+            </span>
+          </button>
+        )}
       </div>
 
-      <nav className={`${styles.menuOverlay} ${menuOpen ? styles.menuOverlayOpen : ""}`} aria-label="Principal">
-        <div className={styles.menuPanel}>
+      <nav
+        className={`${styles.menuOverlay} ${menuOpen ? styles.menuOverlayOpen : ""}`}
+        aria-label="Principal"
+        aria-hidden={!menuOpen}
+        onClick={closeMenu}
+      >
+        <div className={styles.menuPanel} onClick={(event) => event.stopPropagation()}>
           {navigation.map((item) => (
             <Link
               key={item.slug}
               href={navMap[item.slug] ?? "/"}
               className={styles.menuLink}
-              onClick={() => setMenuOpen(false)}
+              onClick={closeMenu}
             >
               {item.label}
             </Link>
@@ -78,12 +87,28 @@ export function HeroNav({ brand, navigation, logoUrl, whatsappUrl }: HeroNavProp
             className={styles.menuWhatsapp}
             target="_blank"
             rel="noreferrer"
-            onClick={() => setMenuOpen(false)}
+            onClick={closeMenu}
           >
             WhatsApp
           </a>
         </div>
       </nav>
+
+      {menuOpen && (
+        <button
+          type="button"
+          className={`${styles.menuButton} ${styles.menuButtonOpen}`}
+          aria-label="Fechar menu"
+          aria-expanded={true}
+          onClick={closeMenu}
+        >
+          <span className={styles.menuCircle} aria-hidden="true" />
+          <span className={styles.menuIcon} aria-hidden="true">
+            <span className={styles.menuLine} />
+            <span className={styles.menuLine} />
+          </span>
+        </button>
+      )}
     </>
   );
 }

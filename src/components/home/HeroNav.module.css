@@ -11,10 +11,6 @@
   padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 6vw, 5.5rem) 0;
 }
 
-.topBarOpen {
-  z-index: 210;
-}
-
 .logoBlock {
   display: flex;
   align-items: center;
@@ -70,7 +66,7 @@
   position: fixed;
   top: clamp(1.25rem, 3vw, 2rem);
   right: clamp(1.25rem, 6vw, 5.5rem);
-  z-index: 220;
+  z-index: 250;
   width: 44px;
   height: 44px;
 }
@@ -94,12 +90,13 @@
 .menuOverlay {
   position: fixed;
   inset: 0;
-  z-index: 200;
+  z-index: 230;
   display: flex;
   justify-content: flex-end;
   background: rgba(0, 0, 0, 0.55);
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
   transition:
     opacity 0.35s ease,
     visibility 0.35s ease;
@@ -108,6 +105,7 @@
 .menuOverlayOpen {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
 }
 
 .menuPanel {

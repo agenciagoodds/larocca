@@ -52,6 +52,14 @@
   white-space: nowrap;
 }
 
+.titleDesktop {
+  display: block;
+}
+
+.titleMobile {
+  display: none;
+}
+
 .subtitle {
   margin: clamp(1.25rem, 3vw, 1.75rem) 0 clamp(2rem, 4vw, 2.75rem);
   width: 100%;
@@ -103,9 +111,20 @@
 }
 
 @media (max-width: 900px) {
-  .titleLine {
-    font-size: clamp(2.2rem, 8.5vw, 3.4rem);
+  .titleDesktop {
+    display: none;
+  }
+
+  .titleMobile {
+    display: block;
+  }
+
+  .titleMobile .titleLine {
+    font-size: clamp(2.35rem, 9.5vw, 3.15rem);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
     white-space: normal;
+    text-wrap: balance;
   }
 }
 

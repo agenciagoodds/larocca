@@ -15,6 +15,7 @@ type HeroProps = {
 
 export function Hero({ hero, brand, navigation, logoUrl, whatsappUrl }: HeroProps) {
   const titleLines = splitLines(hero.title);
+  const mobileTitleLines = getMobileTitleLines(titleLines);
   const descriptionLines = splitLines(hero.description).map((line) => preventWidows(line));
 
   return (
@@ -42,11 +43,20 @@ export function Hero({ hero, brand, navigation, logoUrl, whatsappUrl }: HeroProp
 
       <div className={styles.content}>
         <h1 className={styles.title}>
-          {titleLines.map((line) => (
-            <span key={line} className={styles.titleLine}>
-              {line}
-            </span>
-          ))}
+          <span className={styles.titleDesktop}>
+            {titleLines.map((line) => (
+              <span key={line} className={styles.titleLine}>
+                {line}
+              </span>
+            ))}
+          </span>
+          <span className={styles.titleMobile}>
+            {mobileTitleLines.map((line) => (
+              <span key={line} className={styles.titleLine}>
+                {line}
+              </span>
+            ))}
+          </span>
         </h1>
 
         <p className={styles.subtitle}>
@@ -63,4 +73,12 @@ export function Hero({ hero, brand, navigation, logoUrl, whatsappUrl }: HeroProp
       </div>
     </section>
   );
+}
+
+function getMobileTitleLines(lines: string[]): string[] {
+  if (lines.length >= 2 && lines[0].endsWith(" para")) {
+    return [lines[0].slice(0, -5), `para ${lines.slice(1).join(" ")}`];
+  }
+
+  return lines;
 }
